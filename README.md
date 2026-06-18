@@ -30,9 +30,9 @@ Once 2-Step Verification is active, you can create the passcode for your script.
 
  2. Change into the Directory 
 
- 3. ``` bash pip install -r requirements.txt ```
+ 3. ``` pip install -r requirements.txt ```
 
- 4. ``` bash python scrape.py ```
+ 4. ``` python scrape.py ```
 
  5. Follow the Prompts for details and time to scrape.
 
